@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MetalDetector — Magnetometer-Powered Metal Detection</title>
+<meta name="description" content="MetalDetector — Turn your iPhone into a metal detector using the built-in magnetometer. Real-time signal visualization, audio feedback, and haptic alerts.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔍</text></svg>">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;background:#000;color:#e0e0e0;line-height:1.7;-webkit-font-smoothing:antialiased}
+.container{max-width:720px;margin:0 auto;padding:40px 24px 80px}
+header{text-align:center;padding:48px 0 32px;border-bottom:1px solid rgba(50,205,50,.15)}
+header h1{font-size:28px;font-weight:700;color:#fff;font-family:"SF Mono",SFMono-Regular,Consolas,monospace}
+header .accent{color:#32cd32}
+header p.subtitle{color:#888;font-size:14px;margin-top:8px;font-family:"SF Mono",monospace}
+nav{display:flex;gap:24px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+nav a{color:#32cd32;text-decoration:none;font-size:13px;font-family:"SF Mono",monospace;padding:6px 16px;border:1px solid rgba(50,205,50,.3);border-radius:8px;transition:all .2s}
+nav a:hover{background:rgba(50,205,50,.1);border-color:#32cd32}
+nav a.active{background:rgba(50,205,50,.15);border-color:#32cd32}
+footer{text-align:center;padding:32px 0;border-top:1px solid rgba(50,205,50,.1);margin-top:48px}
+footer p{font-size:12px;color:#555;font-family:"SF Mono",monospace}
+a{color:#32cd32}
+.badge{display:inline-flex;align-items:center;gap:6px;background:rgba(50,205,50,.1);color:#32cd32;padding:4px 12px;border-radius:20px;font-size:11px;font-family:"SF Mono",monospace;border:1px solid rgba(50,205,50,.2);margin-bottom:24px}
+.hero{text-align:center;padding:60px 0 40px}
+.hero h2{font-size:32px;color:#fff;margin-bottom:12px;font-family:"SF Mono",monospace}
+.hero p{font-size:16px;color:#999;max-width:480px;margin:0 auto 32px;line-height:1.6}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin:32px 0}
+.feature{background:rgba(255,255,255,.03);border:1px solid rgba(255,255,255,.06);border-radius:12px;padding:20px;text-align:center}
+.feature .icon{font-size:28px;margin-bottom:8px}
+.feature h4{font-size:13px;color:#fff;font-family:"SF Mono",monospace;margin-bottom:4px}
+.feature p{font-size:12px;color:#888;margin:0}
+.cta{display:inline-block;background:#32cd32;color:#000;font-weight:700;padding:14px 32px;border-radius:12px;text-decoration:none;font-family:"SF Mono",monospace;font-size:14px;margin-top:16px;transition:opacity .2s}
+.cta:hover{opacity:.9;color:#000}
+</style>
+</head>
+<body>
+<header>
+  <h1><span class="accent">⦿</span> MetalDetector</h1>
+  <p class="subtitle">Magnetometer-powered metal detection</p>
+  <nav>
+    <a href="/" class="active">Home</a>
+    <a href="/privacy">Privacy</a>
+    <a href="/terms">Terms</a>
+  </nav>
+</header>
+<div class="container">
+  <div class="hero">
+    <div class="badge">📡 Available on the App Store</div>
+    <h2>Detect Metal with Your iPhone</h2>
+    <p>MetalDetector uses your device's built-in magnetometer to detect ferrous metals nearby. Real-time signal visualization, audio feedback, and haptic alerts.</p>
+    <a href="https://apps.apple.com/app/id6772825809" class="cta">Download on the App Store</a>
+  </div>
+  <div class="features">
+    <div class="feature">
+      <div class="icon">📊</div>
+      <h4>Live Signal Graph</h4>
+      <p>Real-time magnetic field visualization</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🔊</div>
+      <h4>Audio Feedback</h4>
+      <p>Proximity-based tone alerts</p>
+    </div>
+    <div class="feature">
+      <div class="icon">📳</div>
+      <h4>Haptic Response</h4>
+      <p>Feel detections through vibration</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🎚️</div>
+      <h4>Adjustable Sensitivity</h4>
+      <p>Fine-tune detection thresholds</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🔴</div>
+      <h4>Session Recording</h4>
+      <p>Record and review detection sessions</p>
+    </div>
+    <div class="feature">
+      <div class="icon">🌍</div>
+      <h4>39 Languages</h4>
+      <p>Localized for worldwide use</p>
+    </div>
+  </div>
+</div>
+<footer>
+  <p>&copy; 2026 Mobile Alchemy. All rights reserved.</p>
+  <p style="margin-top:8px"><a href="mailto:support@mobilealchemy.co">support@mobilealchemy.co</a></p>
+</footer>
+</body>
+</html>
